@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Arithmetic operation</h1>
+    <input type="number" placeholder="enter the First number" id="a" class="shadow w-25"> <br> <br>
+    <input type="number" placeholder="enter the Second number" id="b" class="shadow w-25"><br> <br>
+    <!-- <input type="text" placeholder="enter the Select operator" id="c" class="shadow"><br> <br> -->
+    <select name="Select operator" id="c" class="shadow w-25">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="%">%</option>
+    </select> <br> <br>
+    <button class="btn btn-dark" onclick="Arith()"> Perform operation</button>
+
+
+    <script>
+        function Arith() {
+            var a = document.getElementById('a').value
+            var b = document.getElementById('b').value
+            var c = document.getElementById('c').value
+            a = Number(a)
+            b = Number(b)
+
+            console.log(typeof a)
+
+
+
+            if (c == "+") {
+                alert("The Addition is : " + (a + b));
+            }
+            else if (c == "-") {
+                alert("The Summation is : " +(a - b));
+            }
+            else if (c == "*") {
+                alert("The Multipication is : " + (a * b));
+            }
+            else if (c == "/") {
+                alert("The Divison is :" + (a / b));
+            }
+            else if (c == "%") {
+                alert("The Module is : " + (a % b));
+            }
+            else {
+                alert("invalid operation");
+            }
+        }
+
+    </script>
+    </div>
+</body>
+
+</html>

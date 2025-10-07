@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="container mt-5">
+        <form>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Employee Name</label>
+                <input type="text" class="form-control" id="empname" aria-describedby="emailHelp"
+                    placeholder="Enter The EmployeeName">
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Job Post</label>
+                <input type="email" class="form-control" id="jobpost" aria-describedby="emailHelp"
+                    placeholder="Enter The Email">
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Job Location</label>
+                <input type="email" class="form-control" id="jobLOcation" aria-describedby="emailHelp"
+                    placeholder="Enter The Email">
+            </div>
+            <button type="button" class="btn btn-primary" onclick="regitration()">Submit</button>
+        </form>
+        <div id="output"></div>
+    </div>
+
+    <script>
+        function regitration(){
+            var empname = document.getElementById('empname').value
+            var jobpost = document.getElementById('jobpost').value
+            var jobLOcation = document.getElementById('jobLOcation').value
+
+            var output = document.getElementById('output')
+            output.innerHTML = `Employee Name is: ${empname} <br>`
+            output.innerHTML += `jobpost is: ${jobpost} <br>`
+            output.innerHTML += `jobLOcation is: ${jobLOcation}`
+        }
+      
+    </script>
+</body>
+
+</html>

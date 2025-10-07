@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var existemail = "sahil123@gmail.com"
+        var existpassword = 1234
+
+        var email = prompt("Enter the Email :")
+        if(email!= ""){
+            if(email == existemail){
+                var oldpassword = prompt("enter the oldpassword")
+                if(existpassword == oldpassword){
+                    var newpassword = prompt("enter the new password")
+                    if(newpassword!=""){
+                        alert("your password has benn changed")
+                    }
+                    else{
+                        alert("enter the password")
+                    }
+                 } else{
+                        alert("password is not match")
+                    }
+            }else{
+                alert("enter the correct email")
+            }
+                }else{
+                    alert("enter the email")
+                }
+            
+        
+    </script>
+</body>
+</html>
